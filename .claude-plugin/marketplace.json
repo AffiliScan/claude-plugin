@@ -1,0 +1,14 @@
+{
+  "name": "affiliscan",
+  "description": "AffiliScan for Claude: find and fix broken affiliate links in your YouTube videos.",
+  "owner": {
+    "name": "AFFILISCAN LTD"
+  },
+  "plugins": [
+    {
+      "name": "affiliscan",
+      "source": "./",
+      "description": "Find and fix broken and out-of-stock affiliate links in your YouTube videos, right from Claude."
+    }
+  ]
+}
