@@ -11,8 +11,10 @@ AffiliScan checks the Amazon and Walmart affiliate links in your YouTube video d
 
 1. Install the plugin (Claude Code):
    ```
-   claude plugin install affiliscan --marketplace affiliscan/claude-plugin
+   claude plugin marketplace add AffiliScan/claude-plugin
+   claude plugin install affiliscan@affiliscan
    ```
+   (Inside Claude Code you can type the same commands with `/plugin` instead of `claude plugin`.)
 2. Type `/mcp`, choose **affiliscan**, sign in to AffiliScan and click **Allow**.
 3. Ask: "Which of my affiliate links need fixing?"
 
