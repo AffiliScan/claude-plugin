@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "affiliscan": {
+      "type": "http",
+      "url": "https://www.affiliscan.app/mcp"
+    }
+  }
+}
