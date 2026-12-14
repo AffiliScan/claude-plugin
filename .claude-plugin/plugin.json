@@ -1,0 +1,14 @@
+{
+  "name": "affiliscan",
+  "displayName": "AffiliScan",
+  "version": "1.0.0",
+  "description": "Find and fix broken and out-of-stock Amazon and Walmart affiliate links in your YouTube videos, and scan videos, right from Claude.",
+  "author": {
+    "name": "AFFILISCAN LTD",
+    "url": "https://www.affiliscan.app"
+  },
+  "homepage": "https://www.affiliscan.app/mcp/documentation",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.affiliscan.app/privacy",
+  "icon": ".claude-plugin/icon.png"
+}
