@@ -22,7 +22,7 @@ You need an AffiliScan account (free plan works). Full guide: https://www.affili
 
 ## What data it sends
 
-When you ask a question, Claude calls AffiliScan with your own sign-in. AffiliScan returns only your own results: links and their status, video titles, scheduled scans, scan history, analytics, prices and ratings, restock alerts and where your products are sold, plus your plan and its limits. Starting a scan sends the YouTube video ID you give; a stock check or replacement search sends the link you choose. AffiliScan never sees your chats, your password, or your YouTube or Amazon accounts. AffiliScan records which tool was used and when, for 90 days, for security. Privacy policy: https://www.affiliscan.app/privacy
+When you ask a question, Claude calls AffiliScan with your own sign-in. AffiliScan returns only your own results: links and their status, video titles, scheduled scans, scan history, analytics, prices and ratings, restock alerts and where your products are sold, plus your plan and its limits. Starting a scan sends the YouTube video ID you give; a stock check or replacement search sends the link you choose, and a ZIP check also sends the ZIP code you give. AffiliScan never sees your chats, your password, or your YouTube or Amazon accounts. AffiliScan records which tool was used and when, for 90 days, for security. Privacy policy: https://www.affiliscan.app/privacy
 
 ## Support
 
