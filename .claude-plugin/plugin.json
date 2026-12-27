@@ -1,14 +1,28 @@
 {
   "name": "affiliscan",
   "displayName": "AffiliScan",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Find and fix broken and out-of-stock Amazon and Walmart affiliate links in your YouTube videos, see where products are still sold in the US, and track prices and restocks, right from Claude.",
   "author": {
     "name": "AffiliScan",
     "url": "https://www.affiliscan.app"
   },
   "homepage": "https://www.affiliscan.app/mcp/documentation",
+  "repository": "https://github.com/AffiliScan/claude-plugin",
+  "documentationUrl": "https://www.affiliscan.app/mcp/documentation",
+  "supportUrl": "https://www.affiliscan.app/contact",
   "license": "MIT",
   "privacyPolicyUrl": "https://www.affiliscan.app/privacy",
-  "icon": ".claude-plugin/icon.png"
+  "termsOfServiceUrl": "https://www.affiliscan.app/terms",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "youtube",
+    "affiliate links",
+    "amazon",
+    "walmart",
+    "broken links",
+    "out of stock",
+    "creators",
+    "link checker"
+  ]
 }
