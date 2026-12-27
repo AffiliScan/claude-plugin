@@ -1,7 +1,7 @@
 {
   "name": "affiliscan",
   "displayName": "AffiliScan",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Find and fix broken and out-of-stock Amazon and Walmart affiliate links in your YouTube videos, see where products are still sold in the US, and track prices and restocks, right from Claude.",
   "author": {
     "name": "AffiliScan",
