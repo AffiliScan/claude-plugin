@@ -1,6 +1,6 @@
 ---
 name: check-links
-description: Help YouTube creators find and fix broken, out-of-stock and redirected Amazon and Walmart affiliate links in their video descriptions using the AffiliScan connector. Use when the user asks about their affiliate links, broken or dead links, out-of-stock products, which videos need fixing, scanning a YouTube video's links, their AffiliScan account, or their scheduled scans.
+description: Help YouTube creators find and fix broken, out-of-stock and redirected Amazon and Walmart affiliate links in their video descriptions using the AffiliScan connector. Use when the user asks about their affiliate links, broken or dead links, out-of-stock products, where a product can still be bought, which videos need fixing, scanning a YouTube video's links, price changes, restock alerts, their AffiliScan plan or limits, or their scheduled scans.
 ---
 
 # AffiliScan: affiliate link doctor
@@ -9,10 +9,15 @@ AffiliScan checks the affiliate links in a creator's YouTube video descriptions 
 
 ## Tools
 
-- `account_overview`: totals (broken, out of stock, redirected, working, not checked yet), plan, scheduled scans. Good first call for "how are my links doing?".
+- `account_overview`: totals (broken, out of stock, redirected, working, not checked yet), and `planAndLimits`: the plan, what it includes, and every limit with what is used, left and when it resets. **Call it first** whenever plan or limits matter.
 - `links_to_fix`: the problem links from the latest results, broken first. Default 25; ask for more (up to 100) only if needed. Filter by `status` when the user asks about one kind.
 - `video_links`: every link in one video, by YouTube link or title words.
-- `scheduled_scans`: channels, playlists and videos AffiliScan checks automatically, with the next scan time.
+- `scheduled_scans`: whether the plan includes scheduled scans, and each saved one as active or **paused** (with why). A paused scan is NOT watching its videos.
+- `scan_history`, `analytics`, `product_watch`, `restock_alerts`: past scans, link health and causes, price and rating changes, and watched out-of-stock products. Read only.
+- `where_sold_products`: out-of-stock products and the US cities where each can still be bought (saved checks, free).
+- `where_sold_check`: checks one product now in 10 cities (or 50 states on paid plans). **Uses 1 of the plan's daily checks** (a product checked in the last 12 hours answers free).
+- `where_sold_zip`: one US ZIP code (paid plans). **Uses 1 ZIP check.**
+- `availability_history`: day-by-day stock history from real checks. A place's answer counts for 8 days; older is "not checked recently" — never present it as current.
 - `scan_video`: checks one video's links now and saves the result. **Uses 1 scan from the creator's plan.**
 - `find_replacement`: AffiliScan's Replacement Finder for one broken or out-of-stock link: up to 3 working products labelled `exact` or `close`, or "back in stock". Also returns `videos`: every video that has this link, each with `fixOnYouTube`, the YouTube Studio page to edit it. **A new search counts toward the plan's replacement searches** (Free: 5 a month); a link searched before is free.
 
@@ -29,6 +34,12 @@ AffiliScan checks the affiliate links in a creator's YouTube video descriptions 
    - If it says the original is back in stock, say the link works again and nothing needs replacing.
    - The options are **plain product links without the creator's affiliate tag.** Tell them to open the one they choose, make their tagged link with Amazon SiteStripe, then open each video's `fixOnYouTube` page and paste it into that description (one replacement fixes every video listed).
    - You cannot edit their YouTube descriptions yourself. AffiliScan's "Links to fix" page (`fixPage`) does the same in the dashboard.
+
+## Plan rules
+
+- Check `planAndLimits` before saying a feature is on, running or possible. If the plan doesn't include it (Free: no scheduled scans, ZIP or 50-state checks, or restock alerts), say plainly that it is a paid feature and give the upgrade link. Never call something "set up" or "being watched" if it is paused.
+- Tell the creator what a tool uses (a scan, a stock check, a replacement search) and how many are left, and ask before using it. Give reset times in their own time zone when you know it.
+- Through the AI, a team member uses their personal account; if `teamNote` is present, explain it when relevant.
 
 ## Scanning rules
 
